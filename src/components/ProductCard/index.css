@@ -1,0 +1,15 @@
+.product_list{
+    width: 230px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.product_img{
+    height: 200px;
+    width: 150px;
+}
+.product_para{
+    font-size: 14px;
+    text-align: center;
+}
