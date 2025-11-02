@@ -13,3 +13,11 @@
     font-size: 14px;
     text-align: center;
 }
+.product_button{
+    background-color: gray;
+    border: none;
+    border-radius: 5px;
+    color:white;
+    height: 40px;
+    width: 100px;
+}

@@ -10,6 +10,7 @@ class ProductCard extends Component{
                 <img src={image} alt={title} className="product_img"/>
                 <p className="product_para">{title}</p>
                 <p>price: {price}</p>
+                <button type="button" className="product_button">Add To Cart</button>
             </li>
         )
     }
